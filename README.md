@@ -13,7 +13,7 @@ zainab@miladi:~$ ./status
 ## 🎓 À propos de moi
 
 - 🎓 Actuellement étudiante en **Master 1 Informatique et Réseaux**
-- 💻 Diplômée en **Informatique des Systèmes Informatiques** — **Faculté des Sciences de Gabès (FSG), Tunisie**
+- 💻 Diplômée en **Ingénierie des Systèmes et Réseaux Informatiques** — **Faculté des Sciences de Gabès (FSG), Tunisie**
 - 🛡️ Passionnée par la **sécurité des réseaux**, la **détection d'anomalies** et l'**IA appliquée à la cybersécurité**
 - 🖥️ Expérience en **administration Windows Server**, automatisation **PowerShell** et gestion des **GPO**
 - 🤝 Engagée dans la vie associative : **IEEE FSG**, **4C FSG**
