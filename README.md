@@ -18,7 +18,6 @@
 
 - 💻 Diplômée en **Informatique des Systèmes Informatiques** — **Faculté des Sciences de Gabès (FSG), Tunisie**
 - 🛡️ Passionnée par la **sécurité des réseaux**, la **détection d'anomalies** et l'**IA appliquée à la cybersécurité**
-- 🏢 Stage de 4 mois à l'**OMMP Zarzis** : conception d'un système intelligent de surveillance du réseau
 - 🖥️ Expérience en **administration Windows Server**, automatisation **PowerShell** et gestion des **GPO**
 - 🤝 Engagée dans la vie associative : **IEEE FSG**, **4C FSG**
 - 🚀 Ouverte aux opportunités en **cybersécurité**, **administration réseau** et **IA**
