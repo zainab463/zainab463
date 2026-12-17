@@ -1,4 +1,4 @@
-```bash
+```text
 zainab@miladi:~$ whoami
 Zainab Miladi — étudiante en Master 1 Informatique & Réseaux
               — Computer Systems Engineering Graduate (FSG, Tunisie)
