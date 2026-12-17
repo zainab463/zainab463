@@ -1,18 +1,14 @@
-<div align="center">
+```bash
+zainab@miladi:~$ whoami
+Zainab Miladi — étudiante en Master 1 Informatique & Réseaux
+              — Computer Systems Engineering Graduate (FSG, Tunisie)
 
-# Bonjour, je suis Zainab Miladi 👋
+zainab@miladi:~$ cat focus.txt
+🛡️ Cybersécurité   🌐 Réseaux   🤖 Détection d'anomalies par IA
 
-### Étudiante en Master 1 Informatique & Réseaux | Computer Systems Engineering Graduate
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=D%C3%A9tection+d'anomalies+r%C3%A9seau;Cybers%C3%A9curit%C3%A9+%26+administration+syst%C3%A8me;Machine+Learning+appliqu%C3%A9+%C3%A0+la+s%C3%A9curit%C3%A9;Toujours+en+train+d'apprendre" alt="Typing SVG" />
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-zainab463-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zainab463)
-
-</div>
-
-<br/>
+zainab@miladi:~$ ./status
+✔ ouverte aux stages, collaborations et projets
+```
 
 ## 🎓 À propos de moi
 
