@@ -4,6 +4,11 @@ Ingénieure en systèmes informatiques, passionnée par les **réseaux**, la **c
 
 - 🎓 Diplômée de la Faculté des Sciences de Gabès
 - 🛡️ Projet de fin d'études : détection intelligente d'anomalies réseau à l'OMMP Zarzis
+  - Simulation réseau multi-constructeurs (Cisco, Juniper, Huawei, Aruba) sous **EVE-NG**
+  - Collecte centralisée des logs avec **rsyslog** sur **Ubuntu Server**, stockage dans **PostgreSQL**
+  - Détection d'anomalies par **Isolation Forest** (Python, scikit-learn) : F1 = 92,9 %, AUC = 0,989
+  - Tableaux de bord et alertes e-mail avec **Grafana**
+  - Assistant IA **SONA** : Mistral via **Ollama** et **Flask**
 - 🌱 En ce moment : je publie mes projets et je construis mon portfolio
 
 <p>
@@ -31,6 +36,10 @@ Ingénieure en systèmes informatiques, passionnée par les **réseaux**, la **c
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" alt="ubuntu" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="grafana" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="flask" width="40" height="40"/>
 </p>
 
-**Sécurité :** Wireshark · Nmap · Burp Suite · Metasploit · Zabbix  ·  **Réseaux :** TCP/IP · VPN · VLAN
+**Sécurité :** Wireshark · Nmap · Burp Suite · Metasploit · Zabbix  ·  **Réseaux :** TCP/IP · VPN · VLAN · EVE-NG · rsyslog · Samba  ·  **IA :** Isolation Forest · Ollama · Mistral
