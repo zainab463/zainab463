@@ -4,29 +4,29 @@ Zainab Miladi — Master's student (M1) in Computer Science & Networks
               — Computer Systems Engineering Graduate (FSG, Tunisia)
 
 zainab@miladi:~$ cat focus.txt
-🛡️ Cybersecurity   🌐 Networking   🤖 AI-driven anomaly detection
+Cybersecurity · Networking · AI-driven anomaly detection
 
 zainab@miladi:~$ ./status
-✔ open to internships, collaborations and projects
+open to internships, collaborations and projects
 ```
 
 <p>
   <a href="https://zainab463.github.io"><img src="https://img.shields.io/badge/Portfolio-zainab463.github.io-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
 
-## 🎓 About Me
+## About Me
 
-- 🎓 Currently pursuing a **Master's degree (M1) in Computer Science & Networks**
-- 💻 **Computer Systems & Networks Engineering** graduate — **Faculty of Sciences of Gabès (FSG), Tunisia**
-- 🛡️ Passionate about **network security**, **anomaly detection** and **AI for cybersecurity**
-- 🧪 Practicing hands-on cybersecurity labs on **TryHackMe** 
-- 🖥️ Hands-on experience in **Windows Server administration**, **PowerShell** automation and **GPO** management
-- 🤝 Active member of student clubs: **IEEE FSG**, **4C FSG**
-- 🚀 Open to opportunities in **cybersecurity**, **network administration** and **AI**
+- Currently pursuing a **Master's degree (M1) in Computer Science & Networks**
+- **Computer Systems & Networks Engineering** graduate — **Faculty of Sciences of Gabès (FSG), Tunisia**
+- Passionate about **network security**, **anomaly detection** and **AI for cybersecurity**
+- Practicing hands-on cybersecurity labs on **TryHackMe**
+- Hands-on experience in **Windows Server administration**, **PowerShell** automation and **GPO** management
+- Active member of student clubs: **IEEE FSG**, **4C FSG**
+- Open to opportunities in **cybersecurity**, **network administration** and **AI**
 
 <br/>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -50,7 +50,7 @@ zainab@miladi:~$ ./status
 
 </div>
 
-**🔐 Security**
+** Security**
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-2E1065?style=flat-square&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4C1D95?style=flat-square)
@@ -58,7 +58,7 @@ zainab@miladi:~$ ./status
 ![Metasploit](https://img.shields.io/badge/Metasploit-7C3AED?style=flat-square)
 ![Zabbix](https://img.shields.io/badge/Zabbix-9333EA?style=flat-square&logo=zabbix&logoColor=white)
 
-**🛡️ SOC**
+** SOC**
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-2E1065?style=flat-square)
 ![Splunk](https://img.shields.io/badge/Splunk-4C1D95?style=flat-square&logo=splunk&logoColor=white)
@@ -72,7 +72,7 @@ zainab@miladi:~$ ./status
 ![Zeek](https://img.shields.io/badge/Zeek-7C3AED?style=flat-square)
 ![VirusTotal](https://img.shields.io/badge/VirusTotal-9333EA?style=flat-square&logo=virustotal&logoColor=white)
 
-**🌐 Networking**
+** Networking**
 
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-2E1065?style=flat-square)
 ![VPN](https://img.shields.io/badge/VPN-4C1D95?style=flat-square)
@@ -81,7 +81,7 @@ zainab@miladi:~$ ./status
 ![rsyslog](https://img.shields.io/badge/rsyslog-9333EA?style=flat-square)
 ![Cisco](https://img.shields.io/badge/Cisco-A855F7?style=flat-square&logo=cisco&logoColor=white)
 
-**🤖 AI**
+** AI**
 
 ![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-2E1065?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-4C1D95?style=flat-square&logo=ollama&logoColor=white)
@@ -89,47 +89,47 @@ zainab@miladi:~$ ./status
 
 <br/>
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🛡️ [Intelligent Network Anomaly Detection System](https://github.com/zainab463/network-anomaly-detection)
+### [Intelligent Network Anomaly Detection System](https://github.com/zainab463/network-anomaly-detection)
 *Final year project*
-- 🌐 Multi-vendor network simulation (**Cisco, Juniper, Huawei, Aruba**) on **EVE-NG**
-- 📥 Centralized log collection with **rsyslog** on **Ubuntu Server**
-- 🐍 Multi-vendor log parsing pipeline in **Python**, stored in **PostgreSQL**
-- 🌲 Anomaly detection with **Isolation Forest**
-- 📊 Dashboards and email alerting with **Grafana**
-- 🤖 **SONA** AI assistant: Mistral via **Ollama** and **Flask**
+- Multi-vendor network simulation (**Cisco, Juniper, Huawei, Aruba**) on **EVE-NG**
+- Centralized log collection with **rsyslog** on **Ubuntu Server**
+- Multi-vendor log parsing pipeline in **Python**, stored in **PostgreSQL**
+- Anomaly detection with **Isolation Forest**
+- Dashboards and email alerting with **Grafana**
+- **SONA** AI assistant: Mistral via **Ollama** and **Flask**
 
 ---
 
-### 🎣 [Automatic Phishing Detection](https://github.com/zainab463/phishing_project)
+### [Automatic Phishing Detection](https://github.com/zainab463/phishing_project)
 Classifies an email as phishing or legitimate, with a probability score.
-- 🐍 **Python**, **TF-IDF**, **logistic regression** (scikit-learn)
-- 🖥️ **Streamlit** web interface
+- **Python**, **TF-IDF**, **logistic regression** (scikit-learn)
+- **Streamlit** web interface
 
 ---
 
-### 🛒 [Supermarket Customer Behavior Prediction](https://github.com/zainab463/supermarket-markov-chain)
+### [Supermarket Customer Behavior Prediction](https://github.com/zainab463/supermarket-markov-chain)
 Models customer movement between aisles with a **discrete-time Markov chain**.
-- 📐 Transition matrix, *n*-step prediction and **stationary distribution**
-- 🖥️ Interactive **Streamlit** app (NumPy, pandas, NetworkX)
+- Transition matrix, *n*-step prediction and **stationary distribution**
+- Interactive **Streamlit** app (NumPy, pandas, NetworkX)
 
 ---
 
-### ♻️ [EcoFashion — Circular Fashion Platform](https://github.com/zainab463/ecofashion-circular-platform)
+### [EcoFashion — Circular Fashion Platform](https://github.com/zainab463/ecofashion-circular-platform)
 Web platform to exchange, donate and recycle clothes.
-- ⚛️ **Next.js**, **React**, **TypeScript**, **Tailwind CSS**
-- 👕 Marketplace, associations, recycling, user dashboard and admin panel
+- **Next.js**, **React**, **TypeScript**, **Tailwind CSS**
+- Marketplace, associations, recycling, user dashboard and admin panel
 
 ---
 
-### 🖥️ Windows Server Administration & Automation
+### Windows Server Administration & Automation
 *Internship*
-- ⚙️ **GPO** management and automation with **PowerShell**
+- **GPO** management and automation with **PowerShell**
 
 <br/>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -142,6 +142,6 @@ Web platform to exchange, donate and recycle clothes.
 
 <div align="center">
 
-💜 *Open to internships, collaborations and opportunities in cybersecurity, networking and AI. Feel free to reach out!*
+ *Open to internships, collaborations and opportunities in cybersecurity, networking and AI. Feel free to reach out!*
 
 </div>
