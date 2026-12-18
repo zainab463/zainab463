@@ -105,6 +105,13 @@ Classifies an email as phishing or legitimate, with a probability score.
 
 ---
 
+### 🛒 [Supermarket Customer Behavior Prediction](https://github.com/zainab463/supermarket-markov-chain)
+Models customer movement between aisles with a **discrete-time Markov chain**.
+- 📐 Transition matrix, *n*-step prediction and **stationary distribution**
+- 🖥️ Interactive **Streamlit** app (NumPy, pandas, NetworkX)
+
+---
+
 ### 🖥️ Windows Server Administration & Automation
 *Internship*
 - ⚙️ **GPO** management and automation with **PowerShell**
