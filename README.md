@@ -112,6 +112,13 @@ Models customer movement between aisles with a **discrete-time Markov chain**.
 
 ---
 
+### ♻️ [EcoFashion — Circular Fashion Platform](https://github.com/zainab463/ecofashion-circular-platform)
+Web platform to exchange, donate and recycle clothes.
+- ⚛️ **Next.js**, **React**, **TypeScript**, **Tailwind CSS**
+- 👕 Marketplace, associations, recycling, user dashboard and admin panel
+
+---
+
 ### 🖥️ Windows Server Administration & Automation
 *Internship*
 - ⚙️ **GPO** management and automation with **PowerShell**
