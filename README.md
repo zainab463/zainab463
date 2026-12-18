@@ -14,7 +14,7 @@ open to internships, collaborations and projects
   <a href="https://zainab463.github.io"><img src="https://img.shields.io/badge/Portfolio-zainab463.github.io-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
 
-## About Me
+## ▸ About Me
 
 - Currently pursuing a **Master's degree (M1) in Computer Science & Networks**
 - **Computer Systems & Networks Engineering** graduate — **Faculty of Sciences of Gabès (FSG), Tunisia**
@@ -26,7 +26,7 @@ open to internships, collaborations and projects
 
 <br/>
 
-## Tech Stack
+## ▸ Tech Stack
 
 <div align="center">
 
@@ -89,7 +89,7 @@ open to internships, collaborations and projects
 
 <br/>
 
-## Featured Projects
+## ▸ Featured Projects
 
 ### [Intelligent Network Anomaly Detection System](https://github.com/zainab463/network-anomaly-detection)
 *Final year project*
@@ -129,7 +129,7 @@ Web platform to exchange, donate and recycle clothes.
 
 <br/>
 
-## GitHub Stats
+## ▸ GitHub Stats
 
 <div align="center">
 
