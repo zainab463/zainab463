@@ -15,7 +15,7 @@ zainab@miladi:~$ ./status
 - 🎓 Currently pursuing a **Master's degree (M1) in Computer Science & Networks**
 - 💻 **Computer Systems & Networks Engineering** graduate — **Faculty of Sciences of Gabès (FSG), Tunisia**
 - 🛡️ Passionate about **network security**, **anomaly detection** and **AI for cybersecurity**
-- 🧪 Practicing hands-on cybersecurity labs on **TryHackMe** — 183-day streak
+- 🧪 Practicing hands-on cybersecurity labs on **TryHackMe** 
 - 🖥️ Hands-on experience in **Windows Server administration**, **PowerShell** automation and **GPO** management
 - 🤝 Active member of student clubs: **IEEE FSG**, **4C FSG**
 - 🚀 Open to opportunities in **cybersecurity**, **network administration** and **AI**
