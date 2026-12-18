@@ -1,23 +1,23 @@
 ```text
 zainab@miladi:~$ whoami
-Zainab Miladi — étudiante en Master 1 Informatique & Réseaux
-              — Computer Systems Engineering Graduate (FSG, Tunisie)
+Zainab Miladi — Master's student (M1) in Computer Science & Networks
+              — Computer Systems Engineering Graduate (FSG, Tunisia)
 
 zainab@miladi:~$ cat focus.txt
-🛡️ Cybersécurité   🌐 Réseaux   🤖 Détection d'anomalies par IA
+🛡️ Cybersecurity   🌐 Networking   🤖 AI-driven anomaly detection
 
 zainab@miladi:~$ ./status
-✔ ouverte aux stages, collaborations et projets
+✔ open to internships, collaborations and projects
 ```
 
-## 🎓 À propos de moi
+## 🎓 About Me
 
-- 🎓 Actuellement étudiante en **Master 1 Informatique et Réseaux**
-- 💻 Diplômée en **Ingénierie des Systèmes et Réseaux Informatiques** — **Faculté des Sciences de Gabès (FSG), Tunisie**
-- 🛡️ Passionnée par la **sécurité des réseaux**, la **détection d'anomalies** et l'**IA appliquée à la cybersécurité**
-- 🖥️ Expérience en **administration Windows Server**, automatisation **PowerShell** et gestion des **GPO**
-- 🤝 Engagée dans la vie associative : **IEEE FSG**, **4C FSG**
-- 🚀 Ouverte aux opportunités en **cybersécurité**, **administration réseau** et **IA**
+- 🎓 Currently pursuing a **Master's degree (M1) in Computer Science & Networks**
+- 💻 **Computer Systems & Networks Engineering** graduate — **Faculty of Sciences of Gabès (FSG), Tunisia**
+- 🛡️ Passionate about **network security**, **anomaly detection** and **AI for cybersecurity**
+- 🖥️ Hands-on experience in **Windows Server administration**, **PowerShell** automation and **GPO** management
+- 🤝 Active member of student clubs: **IEEE FSG**, **4C FSG**
+- 🚀 Open to opportunities in **cybersecurity**, **network administration** and **AI**
 
 <br/>
 
@@ -45,7 +45,7 @@ zainab@miladi:~$ ./status
 
 </div>
 
-**🔐 Sécurité**
+**🔐 Security**
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-2E1065?style=flat-square&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4C1D95?style=flat-square)
@@ -67,7 +67,7 @@ zainab@miladi:~$ ./status
 ![Zeek](https://img.shields.io/badge/Zeek-7C3AED?style=flat-square)
 ![VirusTotal](https://img.shields.io/badge/VirusTotal-9333EA?style=flat-square&logo=virustotal&logoColor=white)
 
-**🌐 Réseaux**
+**🌐 Networking**
 
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-2E1065?style=flat-square)
 ![VPN](https://img.shields.io/badge/VPN-4C1D95?style=flat-square)
@@ -76,7 +76,7 @@ zainab@miladi:~$ ./status
 ![rsyslog](https://img.shields.io/badge/rsyslog-9333EA?style=flat-square)
 ![Cisco](https://img.shields.io/badge/Cisco-A855F7?style=flat-square&logo=cisco&logoColor=white)
 
-**🤖 IA**
+**🤖 AI**
 
 ![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-2E1065?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-4C1D95?style=flat-square&logo=ollama&logoColor=white)
@@ -84,33 +84,33 @@ zainab@miladi:~$ ./status
 
 <br/>
 
-## 🚀 Projets phares
+## 🚀 Featured Projects
 
-### 🛡️ Système intelligent de détection d'anomalies réseau — OMMP Zarzis
-*Projet de fin d'études*
-- 🌐 Simulation réseau multi-constructeurs (**Cisco, Juniper, Huawei, Aruba**) sous **EVE-NG**
-- 📥 Collecte centralisée des logs avec **rsyslog** sur **Ubuntu Server**
-- 🐍 Pipeline **Python** de parsing multi-constructeurs, stockage dans **PostgreSQL**
-- 🌲 Détection par **Isolation Forest**
-- 📊 Tableaux de bord et alertes e-mail avec **Grafana**
-- 🤖 Assistant IA **SONA** : Mistral via **Ollama** et **Flask**
-
----
-
-### 🎣 [Détection automatique de phishing](https://github.com/zainab463/phishing_project)
-Classe un email comme phishing ou légitime, avec une probabilité.
-- 🐍 **Python**, **TF-IDF**, **régression logistique** (scikit-learn)
-- 🖥️ Interface web **Streamlit**
+### 🛡️ Intelligent Network Anomaly Detection System — OMMP Zarzis
+*Final year project*
+- 🌐 Multi-vendor network simulation (**Cisco, Juniper, Huawei, Aruba**) on **EVE-NG**
+- 📥 Centralized log collection with **rsyslog** on **Ubuntu Server**
+- 🐍 Multi-vendor log parsing pipeline in **Python**, stored in **PostgreSQL**
+- 🌲 Anomaly detection with **Isolation Forest**
+- 📊 Dashboards and email alerting with **Grafana**
+- 🤖 **SONA** AI assistant: Mistral via **Ollama** and **Flask**
 
 ---
 
-### 🖥️ Administration et automatisation Windows Server
-*Stage*
-- ⚙️ Gestion des **GPO** et automatisation avec **PowerShell**
+### 🎣 [Automatic Phishing Detection](https://github.com/zainab463/phishing_project)
+Classifies an email as phishing or legitimate, with a probability score.
+- 🐍 **Python**, **TF-IDF**, **logistic regression** (scikit-learn)
+- 🖥️ **Streamlit** web interface
+
+---
+
+### 🖥️ Windows Server Administration & Automation
+*Internship*
+- ⚙️ **GPO** management and automation with **PowerShell**
 
 <br/>
 
-## 📊 Statistiques GitHub
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -123,6 +123,6 @@ Classe un email comme phishing ou légitime, avec une probabilité.
 
 <div align="center">
 
-💜 *Ouverte aux stages, collaborations et opportunités en cybersécurité, réseaux et IA. N'hésitez pas à me contacter !*
+💜 *Open to internships, collaborations and opportunities in cybersecurity, networking and AI. Feel free to reach out!*
 
 </div>
