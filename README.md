@@ -50,7 +50,7 @@ open to internships, collaborations and projects
 
 </div>
 
-** Security**
+**Security**
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-2E1065?style=flat-square&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4C1D95?style=flat-square)
@@ -58,7 +58,7 @@ open to internships, collaborations and projects
 ![Metasploit](https://img.shields.io/badge/Metasploit-7C3AED?style=flat-square)
 ![Zabbix](https://img.shields.io/badge/Zabbix-9333EA?style=flat-square&logo=zabbix&logoColor=white)
 
-** SOC**
+**SOC**
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-2E1065?style=flat-square)
 ![Splunk](https://img.shields.io/badge/Splunk-4C1D95?style=flat-square&logo=splunk&logoColor=white)
@@ -72,7 +72,7 @@ open to internships, collaborations and projects
 ![Zeek](https://img.shields.io/badge/Zeek-7C3AED?style=flat-square)
 ![VirusTotal](https://img.shields.io/badge/VirusTotal-9333EA?style=flat-square&logo=virustotal&logoColor=white)
 
-** Networking**
+**Networking**
 
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-2E1065?style=flat-square)
 ![VPN](https://img.shields.io/badge/VPN-4C1D95?style=flat-square)
@@ -81,7 +81,7 @@ open to internships, collaborations and projects
 ![rsyslog](https://img.shields.io/badge/rsyslog-9333EA?style=flat-square)
 ![Cisco](https://img.shields.io/badge/Cisco-A855F7?style=flat-square&logo=cisco&logoColor=white)
 
-** AI**
+**AI**
 
 ![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-2E1065?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-4C1D95?style=flat-square&logo=ollama&logoColor=white)
@@ -142,6 +142,6 @@ Web platform to exchange, donate and recycle clothes.
 
 <div align="center">
 
- *Open to internships, collaborations and opportunities in cybersecurity, networking and AI. Feel free to reach out!*
+*Open to internships, collaborations and opportunities in cybersecurity, networking and AI. Feel free to reach out!*
 
 </div>
