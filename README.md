@@ -53,6 +53,20 @@ zainab@miladi:~$ ./status
 ![Metasploit](https://img.shields.io/badge/Metasploit-7C3AED?style=flat-square)
 ![Zabbix](https://img.shields.io/badge/Zabbix-9333EA?style=flat-square&logo=zabbix&logoColor=white)
 
+**🛡️ SOC**
+
+![Wazuh](https://img.shields.io/badge/Wazuh-2E1065?style=flat-square)
+![Splunk](https://img.shields.io/badge/Splunk-4C1D95?style=flat-square&logo=splunk&logoColor=white)
+![ELK](https://img.shields.io/badge/ELK_%2F_Elastic-6D28D9?style=flat-square&logo=elastic&logoColor=white)
+![QRadar](https://img.shields.io/badge/QRadar-7C3AED?style=flat-square&logo=ibm&logoColor=white)
+![Suricata](https://img.shields.io/badge/Suricata-9333EA?style=flat-square)
+![Snort](https://img.shields.io/badge/Snort-A855F7?style=flat-square)
+![TheHive](https://img.shields.io/badge/TheHive-2E1065?style=flat-square)
+![Cortex](https://img.shields.io/badge/Cortex-4C1D95?style=flat-square)
+![MISP](https://img.shields.io/badge/MISP-6D28D9?style=flat-square)
+![Zeek](https://img.shields.io/badge/Zeek-7C3AED?style=flat-square)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-9333EA?style=flat-square&logo=virustotal&logoColor=white)
+
 **🌐 Réseaux**
 
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-2E1065?style=flat-square)
