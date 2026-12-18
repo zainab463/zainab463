@@ -91,7 +91,7 @@ zainab@miladi:~$ ./status
 - 🌐 Simulation réseau multi-constructeurs (**Cisco, Juniper, Huawei, Aruba**) sous **EVE-NG**
 - 📥 Collecte centralisée des logs avec **rsyslog** sur **Ubuntu Server**
 - 🐍 Pipeline **Python** de parsing multi-constructeurs, stockage dans **PostgreSQL**
-- 🌲 Détection par **Isolation Forest** — **F1 = 92,9 %**, **AUC = 0,989**
+- 🌲 Détection par **Isolation Forest**
 - 📊 Tableaux de bord et alertes e-mail avec **Grafana**
 - 🤖 Assistant IA **SONA** : Mistral via **Ollama** et **Flask**
 
