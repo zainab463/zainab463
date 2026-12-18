@@ -86,7 +86,7 @@ zainab@miladi:~$ ./status
 
 ## 🚀 Featured Projects
 
-### 🛡️ Intelligent Network Anomaly Detection System — OMMP Zarzis
+### 🛡️ [Intelligent Network Anomaly Detection System](https://github.com/zainab463/network-anomaly-detection)
 *Final year project*
 - 🌐 Multi-vendor network simulation (**Cisco, Juniper, Huawei, Aruba**) on **EVE-NG**
 - 📥 Centralized log collection with **rsyslog** on **Ubuntu Server**
