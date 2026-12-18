@@ -10,6 +10,10 @@ zainab@miladi:~$ ./status
 ✔ open to internships, collaborations and projects
 ```
 
+<p>
+  <a href="https://zainab463.github.io"><img src="https://img.shields.io/badge/Portfolio-zainab463.github.io-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</p>
+
 ## 🎓 About Me
 
 - 🎓 Currently pursuing a **Master's degree (M1) in Computer Science & Networks**
